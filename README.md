@@ -40,6 +40,12 @@ Expected Capabilities:
 
 ---
 
+<img width="1513" height="740" alt="WhatsApp Image 2026-04-16 at 5 20 30 PM" src="https://github.com/user-attachments/assets/5860cd49-aae6-4ee7-8b56-a29af0bf3307" />
+
+<img width="1600" height="838" alt="WhatsApp Image 2026-04-16 at 5 20 31 PM" src="https://github.com/user-attachments/assets/bd10cbef-95cb-49d9-b41b-7a521785a4a5" />
+
+<img width="1600" height="840" alt="WhatsApp Image 2026-04-16 at 5 20 31 PM (1)" src="https://github.com/user-attachments/assets/7b329ee9-30c9-49d0-a987-cc993ff40bb9" />
+
 ## Key Features
 
 ### Natural Language Workflow Execution
@@ -336,9 +342,8 @@ Summarize today's uploaded reports
 
 This project is for educational and hackathon purposes.
 
-<img width="1600" height="838" alt="WhatsApp Image 2026-04-16 at 5 20 31 PM" src="https://github.com/user-attachments/assets/bd10cbef-95cb-49d9-b41b-7a521785a4a5" />
-<img width="1600" height="840" alt="WhatsApp Image 2026-04-16 at 5 20 31 PM (1)" src="https://github.com/user-attachments/assets/7b329ee9-30c9-49d0-a987-cc993ff40bb9" />
-<img width="1513" height="740" alt="WhatsApp Image 2026-04-16 at 5 20 30 PM" src="https://github.com/user-attachments/assets/5860cd49-aae6-4ee7-8b56-a29af0bf3307" />
+
+
 
 
 
