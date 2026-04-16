@@ -1,0 +1,60 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: geassflow-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: geassflow
+      POSTGRES_USER: geassflow
+      POSTGRES_PASSWORD: geassflow
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U geassflow -d geassflow"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - geassflow_net
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: geassflow-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://geassflow:geassflow@db:5432/geassflow
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    volumes:
+      - backend_data:/app/data
+    networks:
+      - geassflow_net
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: geassflow-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "5173:80"
+    networks:
+      - geassflow_net
+
+volumes:
+  postgres_data:
+  backend_data:
+
+networks:
+  geassflow_net:
+    name: geassflow_net
